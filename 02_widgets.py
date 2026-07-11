@@ -8,6 +8,7 @@ script re-runs on every interaction, that variable always holds the
 latest value. You read it like a normal Python variable.
 """
 
+# import statements
 import streamlit as st
 from datetime import date
 
