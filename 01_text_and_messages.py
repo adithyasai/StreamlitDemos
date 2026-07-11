@@ -7,7 +7,7 @@ KEY IDEA: A Streamlit script runs TOP TO BOTTOM every time the user
 interacts with the page. You just add elements in order; Streamlit
 draws them on the screen. No callbacks, no event handlers needed.
 """
-
+# this is import statement
 import streamlit as st
 
 # ---- Ways to display text (pick the right size for the job) ----
